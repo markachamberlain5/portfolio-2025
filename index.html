@@ -1,225 +1,356 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mark Chamberlain | designer</title>
-    <meta name="description" content="Portfolio of Mark Chamberlain — Design Engineer specializing in FinTech, regulated services, and production-ready UX.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mark Chamberlain — Design Engineer &amp; Problem Solver</title>
+  <meta name="description" content="15+ years bridging graphic craft, brand campaigns, and regulated financial product engineering.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="Images/Mark-Hero.webp" type="image/webp">
+  <!-- Fonts: Newsreader & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="style.css">
+  <!-- Bootstrap 5 Grid -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css" rel="stylesheet">
+
+  <!-- Portfolio Styles -->
+  <link rel="stylesheet" href="css/styles.css">
 </head>
+<body>
+  <div class="site-shell">
 
-<body class="bg-white text-gray-900 antialiased">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-location-bar">
+        <p class="header-location">NORTHAMPTON, UK</p>
+      </div>
 
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+      <div class="header-main">
+        <div class="row g-3 align-items-end">
+          <div class="col-lg-8">
+            <p class="header-eyebrow">DESIGN ENGINEER &bull; PROBLEM SOLVER</p>
+            <h1 class="site-title"><a href="index.html">Mark Chamberlain</a></h1>
+          </div>
 
-    <div id="loader" class="fixed inset-0 z-[100] bg-white flex flex-col items-center justify-center transition-opacity duration-500" role="status" aria-live="polite" aria-busy="true">
-        <p class="text-sm font-bold text-gray-900 tracking-[0.2em] animate-pulse">SYSTEMS LOADING</p>
+          <div class="col-lg-4">
+            <div class="header-aside">
+              <p class="header-summary">15+ years bridging graphic craft, brand campaigns, and regulated financial product engineering.</p>
+              <nav class="site-nav" aria-label="Primary navigation">
+                <a href="#work">01. Selected Work</a>
+                <a href="#about">02. About &amp; Stack</a>
+                <a href="#contact">03. Contact</a>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / Practice Overview -->
+      <section class="hero-section" aria-label="Practice overview">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <span class="eyebrow-badge">PRACTICE OVERVIEW &bull; 15 YEARS EXPERIENCE</span>
+            <h2 class="hero-heading">15 Years of Knowledge of Design, Old and New</h2>
+            <p class="hero-body">
+              I started working as a designer in agencies working on global brands as well as small shops and charities like the Red Cross, RSPCA and NHS England. I started learning code as part of this knowledge of branding and helping clients expand their reach. From here I helped agencies expand their services, bring on new members and create the digital side of the business&mdash;and started a design company built on this problem-solving foundation.
+            </p>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-feature-stage">
+              <img
+                src="Assets/collage/CollageHandPoint.png"
+                alt=""
+                class="collage-item collage-hand-point"
+                aria-hidden="true"
+              >
+
+              <article class="feature-card">
+                <p class="feature-card-eyebrow">FEATURED TECHNICAL WRITE-UP</p>
+                <p class="feature-card-quote">&ldquo;Fact Find &mdash; Bridging complex regulated financial advice discovery with clean, engineer-ready component architecture.&rdquo;</p>
+                <div class="feature-card-footer">
+                  <span class="feature-card-meta">CASE STUDY &amp; SYSTEM NOTES</span>
+                  <button type="button" class="feature-card-link" data-open-writeup>READ WRITE-UP &rarr;</button>
+                </div>
+              </article>
+
+              <img
+                src="Assets/collage/CollageMouthOpen.png"
+                alt=""
+                class="collage-item collage-mouth-open"
+                aria-hidden="true"
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 01: Case Study Index -->
+      <section class="work-section" id="work" aria-labelledby="work-heading">
+        <div class="section-header-row">
+          <div>
+            <p class="section-eyebrow">SECTION 01 &bull; SELECTED WORK &amp; WRITE-UPS</p>
+            <h3 class="section-title" id="work-heading">Case Study Index</h3>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter case studies">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">ALL (06)</button>
+            <button type="button" class="filter-btn" data-filter="fintech" aria-pressed="false">FINTECH &amp; AI</button>
+            <button type="button" class="filter-btn" data-filter="enterprise" aria-pressed="false">ENTERPRISE SAAS</button>
+            <button type="button" class="filter-btn" data-filter="agency" aria-pressed="false">AGENCY &amp; BRAND</button>
+          </div>
+        </div>
+
+        <div class="work-grid-wrapper">
+          <!-- Floating collage cutouts -->
+          <img
+            src="Assets/collage/CollageP10.png"
+            alt=""
+            class="collage-item collage-p10"
+            aria-hidden="true"
+          >
+          <img
+            src="Assets/collage/CollageHandSupport.png"
+            alt=""
+            class="collage-item collage-hand-support"
+            aria-hidden="true"
+          >
+
+          <div class="work-grid">
+            <!-- Row 1, Col 1: Referral Portal -->
+            <a
+              href="projects/referral-portal.html"
+              class="work-card tile-referral"
+              data-categories="fintech enterprise"
+              aria-label="Open Referral Portal case study"
+            >
+              <img src="Assets/Thumbnails/Thumbnail-Frame15.jpg" alt="Referral Portal mobile form interface mockup">
+              <div class="work-card-overlay">
+                <span class="work-card-tag">Fintech &amp; Enterprise</span>
+                <h4 class="work-card-title">Referral Portal</h4>
+                <span class="work-card-cta">View Case Study (05) &rarr;</span>
+              </div>
+            </a>
+
+            <!-- Row 1, Col 2: Riverside -->
+            <a
+              href="projects/riverside.html"
+              class="work-card tile-riverside"
+              data-categories="agency"
+              aria-label="Open Riverside case study"
+            >
+              <img src="Assets/Thumbnails/Thumbnail-Frame13.jpg" alt="The Riverside Dinner and Film and Tapas and Film posters">
+              <div class="work-card-overlay">
+                <span class="work-card-tag">Agency &amp; Brand</span>
+                <h4 class="work-card-title">The Riverside</h4>
+                <span class="work-card-cta">View Case Study (04) &rarr;</span>
+              </div>
+            </a>
+
+            <!-- Row 1, Col 3: File Reviews -->
+            <a
+              href="projects/file-reviews.html"
+              class="work-card tile-filereviews"
+              data-categories="fintech enterprise"
+              aria-label="Open File Reviews case study"
+            >
+              <img src="Assets/Thumbnails/Thumbnail-Frame14.jpg" alt="File Reviews compliance interface on tablet">
+              <div class="work-card-overlay">
+                <span class="work-card-tag">Enterprise SaaS &amp; Compliance</span>
+                <h4 class="work-card-title">File Reviews</h4>
+                <span class="work-card-cta">View Case Study (05) &rarr;</span>
+              </div>
+            </a>
+
+            <!-- Row 2, Col 1-2: Protection -->
+            <a
+              href="projects/protection.html"
+              class="work-card tile-protection"
+              data-categories="fintech enterprise"
+              aria-label="Open Protection Sourcing case study"
+            >
+              <img src="Assets/Thumbnails/Thumbnail-Frame17.jpg" alt="Protection Sourcing interactive slider interface on tablet">
+              <div class="work-card-overlay">
+                <span class="work-card-tag">Fintech &amp; Enterprise SaaS</span>
+                <h4 class="work-card-title">Protection Sourcing</h4>
+                <span class="work-card-cta">View Case Study (06) &rarr;</span>
+              </div>
+            </a>
+
+            <!-- Row 2, Col 3: MMAP -->
+            <a
+              href="projects/mmap.html"
+              class="work-card tile-mmap"
+              data-categories="fintech enterprise"
+              aria-label="Open MMAP Fee Matching case study"
+            >
+              <img src="Assets/Thumbnails/Thumbnail-Frame12.jpg" alt="MMAP statement upload workflow on tablet">
+              <div class="work-card-overlay">
+                <span class="work-card-tag">Enterprise SaaS</span>
+                <h4 class="work-card-title">MMAP Fee Matching</h4>
+                <span class="work-card-cta">View Case Study (07) &rarr;</span>
+              </div>
+            </a>
+
+            <!-- Row 3-4, Col 1-2: Finzla -->
+            <a
+              href="projects/filza.html"
+              class="work-card tile-finzla"
+              data-categories="fintech"
+              aria-label="Open Finzla mobile app case study"
+            >
+              <img src="Assets/Thumbnails/Thumbnail-Frame18.jpg" alt="Finzla personal finance mobile dashboard">
+              <div class="work-card-overlay">
+                <span class="work-card-tag">Fintech &amp; AI</span>
+                <h4 class="work-card-title">Finzla</h4>
+                <span class="work-card-cta">View Case Study (07) &rarr;</span>
+              </div>
+            </a>
+
+            <!-- Row 3, Col 3: Hunter House -->
+            <div
+              role="button"
+              tabindex="0"
+              class="work-card tile-hunter"
+              data-categories="agency"
+              data-lightbox-src="Assets/Thumbnails/Thumbnail-Frame22.jpg"
+              data-lightbox-caption="Hunter House — Brand Identity & Logo Grid Construction"
+              aria-label="Preview Hunter House brand identity"
+            >
+              <img src="Assets/Thumbnails/Thumbnail-Frame22.jpg" alt="Hunter House logo construction grid">
+              <div class="work-card-overlay">
+                <span class="work-card-tag">Agency &amp; Brand</span>
+                <h4 class="work-card-title">Hunter House</h4>
+                <span class="work-card-cta">Inspect Preview &rarr;</span>
+              </div>
+            </div>
+
+            <!-- Row 4, Col 3: Make Time -->
+            <div
+              role="button"
+              tabindex="0"
+              class="work-card tile-maketime"
+              data-categories="agency"
+              data-lightbox-src="Assets/Thumbnails/Thumbnail-Frame23.jpg"
+              data-lightbox-caption="Make Time — Out-of-Home Bus Shelter Campaign"
+              aria-label="Preview Make Time campaign poster"
+            >
+              <img src="Assets/Thumbnails/Thumbnail-Frame23.jpg" alt="Make Time bus shelter campaign poster">
+              <div class="work-card-overlay">
+                <span class="work-card-tag">Agency &amp; Brand</span>
+                <h4 class="work-card-title">Make Time</h4>
+                <span class="work-card-cta">Inspect Preview &rarr;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 02: About Me & Technical Stack -->
+      <section class="about-section" id="about" aria-labelledby="about-heading">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-7">
+            <p class="section-eyebrow">SECTION 02 &bull; BIOGRAPHY &amp; PHILOSOPHY</p>
+            <h3 class="section-title about-heading" id="about-heading">About Me</h3>
+
+            <div class="about-bio">
+              <div class="about-mouth-wrap" aria-hidden="true">
+                <img src="Assets/collage/CollageMouthGrin.png" alt="">
+              </div>
+
+              <p>
+                I grew up in a small village and got into art early, the way a lot of people do. What shifted things was foundation year, when I found David Carson&rsquo;s work and realised design was about thinking, not decorating. I went to De Montfort University, came out into agencies, and spent years working across very different problems: charity campaigns, NHS communications, automotive advertising. I learned the craft and I learned how to think about things I hadn&rsquo;t encountered before.
+              </p>
+
+              <p>
+                The move into product was gradual. As the web evolved I taught myself to build for it, which meant I could see the gap between what designers hand over and what developers actually need. That ended up being useful. I moved into product design for regulated financial services and have spent the last several years leading design across adviser workflows, compliance tooling, and management information reporting. When the work needed it I got into the codebase. I know enough VB.NET and C# to have a real conversation with engineers rather than guessing at constraints.
+              </p>
+
+              <p class="about-goal">
+                Where I want to get to is lead or head of design, somewhere I can shape how a team approaches design problems rather than just solving them individually.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <aside class="stack-card" aria-label="Disciplines and technical stack">
+              <div class="stack-card-header">
+                <span>DISCIPLINES &amp; TECHNICAL STACK</span>
+                <span class="label-accent">HYBRID PRACTICE</span>
+              </div>
+
+              <div class="stack-list">
+                <div class="stack-item">
+                  <p class="stack-item-label">01 / DESIGN LEADERSHIP &amp; PRODUCT</p>
+                  <p class="stack-item-text">Design Systems, Regulated FinTech UX, Information Architecture, Compliance Workflows, Data Visualization, Design Tokens.</p>
+                </div>
+
+                <div class="stack-item">
+                  <p class="stack-item-label">02 / FRONT-END &amp; CODEBASE FLUENCY</p>
+                  <p class="stack-item-text">HTML5, CSS3 / Tailwind, JavaScript / TypeScript, VB.NET, C#, Component Contracts &amp; Engineer Handover.</p>
+                </div>
+
+                <div class="stack-item">
+                  <p class="stack-item-label">03 / EDUCATION &amp; HERITAGE</p>
+                  <p class="stack-item-text">De Montfort University &bull; 15+ Years across Brand Agencies, Charities (Red Cross, RSPCA, NHS England) &amp; Enterprise SaaS.</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="contact">
+      <div class="footer-top">
+        <div class="row g-3 align-items-end">
+          <div class="col-lg-6">
+            <p class="footer-eyebrow">GET IN TOUCH</p>
+            <p class="footer-name">Mark Chamberlain.</p>
+            <p class="footer-tagline">Design Engineer &bull; Available for Lead / Head of Design roles &amp; select advisory.</p>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="footer-links">
+              <a href="mailto:markachamberlain5@gmail.com" class="footer-btn">Email</a>
+              <a href="Assets/Mark-Chamberlain-CV.pdf" class="footer-btn is-accent" download="Mark-Chamberlain-CV.pdf">Download CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="m-0">&copy; 2026 Mark Chamberlain. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Featured Write-Up Modal -->
+  <div class="modal-backdrop-custom" id="writeupModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="writeupTitle">
+    <div class="writeup-dialog">
+      <p class="feature-card-eyebrow">FEATURED TECHNICAL WRITE-UP &bull; SYSTEM NOTES</p>
+      <h3 id="writeupTitle">Fact Find &mdash; Regulated Financial Advice Discovery</h3>
+      <p>
+        Regulated financial advice software has to balance strict FCA compliance capture with fast, human adviser conversations. Legacy fact finds force teams through rigid multi-page forms that bury conditional logic and disconnect design specs from production code.
+      </p>
+      <p>
+        Across Protection Sourcing, File Reviews, and MMAP, I redesigned the discovery and review workflows around modular, token-driven components&mdash;pairing clear visual hierarchy with state contracts engineers can implement directly in C# / VB.NET and modern front-end templates.
+      </p>
+      <div class="writeup-dialog-footer">
+        <div class="d-flex flex-wrap gap-2">
+          <a href="projects/file-reviews.html" class="modal-btn">File Reviews &rarr;</a>
+          <a href="projects/protection.html" class="modal-btn">Protection &rarr;</a>
+          <a href="projects/mmap.html" class="modal-btn">MMAP &rarr;</a>
+        </div>
+        <button type="button" class="modal-btn" data-close-modal>Close ✕</button>
+      </div>
     </div>
+  </div>
 
-    <div id="nav-placeholder"></div>
-
-    <div id="site-content" class="opacity-0 translate-y-8 blur-md transition-all duration-700 ease-out">
-
-        <main id="main-content">
-
-        <section class="relative h-screen flex items-center justify-center overflow-hidden" aria-label="Introduction">
-            <picture>
-                <source type="image/webp" srcset="Images/Mark-Hero.webp">
-                <img src="Images/Mark-Hero.jpg" alt="" width="2400" height="1600" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover">
-            </picture>
-
-            <div class="relative z-10 text-center max-w-4xl px-6 pt-20">
-                <p class="text-sm font-bold tracking-[0.25em] uppercase text-gray-800 mb-4">Designer - Problem solvers</p>
-                <h1 class="text-5xl md:text-7xl font-bold text-gray-900 tracking-tight mb-2">Mark Chamberlain</h1>
-                <p class="text-lg md:text-xl font-semibold text-orange-600 mb-6">15years of knowledge of design old and new</p>
-                <p class="text-lg md:text-xl mb-6 text-gray-800 font-medium max-w-2xl mx-auto leading-relaxed">
-                    I started working as a designer in agency's working on global bands as well as small shops and charities like the Re cross, RSPCA and NHS England. I started learn code as part of this knowledge of branding and helping client expand there reach. From here I help agency's expand there service and bring on new members and create digital side if the business. I also started a design company based on these problem solving knowledge I have gain from this.
-                </p>
-              
-                <p class="mb-6">
-                    <a href="projects/FactFind.html#implementation-notes" class="text-sm font-semibold text-orange-600 hover:text-orange-700 underline underline-offset-2 focus-visible:ring-2 focus-visible:ring-orange-600 rounded">Featured technical write-up: Fact Find</a>
-                </p>
-                <div class="flex flex-wrap items-center justify-center gap-4">
-                    <button type="button" onclick="document.getElementById('selected-work').scrollIntoView({behavior: 'smooth'})" class="portfolio-cta relative inline-block px-8 py-3 border-2 border-gray-900 text-gray-900 font-bold overflow-hidden group transition-all duration-300 ease-out hover:scale-105 hover:text-white hover:border-orange-600 bg-white/50 backdrop-blur-sm focus-visible:ring-2 focus-visible:ring-orange-600 focus-visible:ring-offset-2 rounded-sm">
-                        <span class="relative z-10">View case studies</span>
-                        <span class="absolute inset-0 bg-orange-600 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300 ease-out portfolio-motion-target" aria-hidden="true"></span>
-                    </button>
-                    <a href="about.html" class="portfolio-cta relative inline-block px-8 py-3 border-2 border-gray-900 text-gray-900 font-semibold bg-white/50 backdrop-blur-sm hover:bg-gray-900 hover:text-white transition-colors duration-300 focus-visible:ring-2 focus-visible:ring-orange-600 focus-visible:ring-offset-2 rounded-sm">About &amp; stack</a>
-                </div>
-            </div>
-        </section>
-
-        <section id="selected-work" class="px-6 py-20 bg-white" aria-labelledby="selected-work-heading">
-            <div class="max-w-6xl mx-auto">
-                <h2 id="selected-work-heading" class="text-4xl font-bold mb-12 text-center text-gray-900">Selected work</h2>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
-                 
-
-                    <a href="projects/MiReporting.html" class="group cursor-pointer portfolio-card-link rounded-lg outline-offset-4">
-                        <div class="portfolio-card bg-gray-50 rounded-lg overflow-hidden hover:shadow-2xl duration-300 h-full flex flex-col border border-gray-200">
-                            <div class="aspect-[4/3] bg-gray-200 overflow-hidden relative">
-                                <picture>
-                                    <source type="image/webp" srcset="Images/Reporting/reportingthumbnail.webp">
-                                    <img src="Images/Reporting/reportingthumbnail.jpg" alt="MI reporting dashboard with folder navigation and report builder" width="800" height="600" decoding="async" fetchpriority="high" class="object-cover w-full h-full group-hover:scale-105 portfolio-motion-target duration-500">
-                                </picture>
-                                <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300 portfolio-motion-target" aria-hidden="true"></div>
-                            </div>
-                            <div class="p-6 flex-1 flex flex-col">
-                                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-orange-600 transition-colors">MI Reporting System</h3>
-                                <p class="text-sm text-gray-600 mb-2 line-clamp-2">Decoupling a legacy database to build a self-serve analytics platform for directors, eliminating developer bottlenecks.</p>
-                                <p class="text-xs text-gray-500 mb-3">Implementation notes · wizard IA · screenshot zoom pattern.</p>
-                                <div class="flex flex-wrap gap-2 mb-4">
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">Data visualization</span>
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">Enterprise SaaS</span>
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">Systems architecture</span>
-                                </div>
-                                <div class="mt-auto pt-4 border-t border-gray-100">
-                                    <p class="text-sm font-semibold text-gray-500">Impact</p>
-                                    <p class="text-lg text-orange-600 font-bold">100% self-serve reporting</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-
-                    <a href="projects/FileReviews.html" class="group cursor-pointer portfolio-card-link rounded-lg outline-offset-4">
-                        <div class="portfolio-card bg-gray-50 rounded-lg overflow-hidden hover:shadow-2xl duration-300 h-full flex flex-col border border-gray-200">
-                            <div class="aspect-[4/3] bg-gray-200 overflow-hidden relative">
-                                <picture>
-                                    <source type="image/webp" srcset="Images/FileReview/AI-thumbnail.webp">
-                                    <img src="Images/FileReview/AI-thumbnail.jpg" alt="AI-assisted file review workflow with question sets and outcomes" width="800" height="600" loading="lazy" decoding="async" class="object-cover w-full h-full group-hover:scale-105 portfolio-motion-target duration-500">
-                                </picture>
-                                <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300 portfolio-motion-target" aria-hidden="true"></div>
-                            </div>
-                            <div class="p-6 flex-1 flex flex-col">
-                                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-orange-600 transition-colors">AI &amp; compliance architecture</h3>
-                                <p class="text-sm text-gray-600 mb-2 line-clamp-2">Designing an AI-assisted review tool to cut compliance bottlenecks in adviser file checking.</p>
-                                <p class="text-xs text-gray-500 mb-3">Implementation notes · flow IA · pseudo-schema for reviewers.</p>
-                                <div class="flex flex-wrap gap-2 mb-4">
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">AI integration</span>
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">Compliance</span>
-                                </div>
-                                <div class="mt-auto pt-4 border-t border-gray-100">
-                                    <p class="text-sm font-semibold text-gray-500">Impact</p>
-                                    <p class="text-lg text-orange-600 font-bold">40% reduction in file review time</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-
-                    <a href="projects/Protection.html" class="group cursor-pointer portfolio-card-link rounded-lg outline-offset-4">
-                        <div class="portfolio-card bg-gray-50 rounded-lg overflow-hidden hover:shadow-2xl duration-300 h-full flex flex-col border border-gray-200">
-                            <div class="aspect-[4/3] bg-gray-200 overflow-hidden relative">
-                                <picture>
-                                    <source type="image/webp" srcset="Images/protection/ProtectionThumnail.webp">
-                                    <img src="Images/protection/ProtectionThumnail.jpg" alt="Protection sourcing workspace with underwriting pathways" width="800" height="600" loading="lazy" decoding="async" class="object-cover w-full h-full group-hover:scale-105 portfolio-motion-target duration-500">
-                                </picture>
-                                <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300 portfolio-motion-target" aria-hidden="true"></div>
-                            </div>
-                            <div class="p-6 flex-1 flex flex-col">
-                                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-orange-600 transition-colors">Modernising protection workflows</h3>
-                                <p class="text-sm text-gray-600 mb-2 line-clamp-2">Untangling a legacy insurance sourcing flow to get advisers from application to offer faster.</p>
-                                <p class="text-xs text-gray-500 mb-3">Implementation notes · slider UI contracts · dense comparison grids.</p>
-                                <div class="flex flex-wrap gap-2 mb-4">
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">FinTech</span>
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">Underwriting logic</span>
-                                </div>
-                                <div class="mt-auto pt-4 border-t border-gray-100">
-                                    <p class="text-sm font-semibold text-gray-500">Impact</p>
-                                    <p class="text-lg text-orange-600 font-bold">35% faster app-to-offer time</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-
-                   
-
-                    <a href="projects/IntroductorPortal.html" class="group cursor-pointer portfolio-card-link rounded-lg outline-offset-4">
-                        <div class="portfolio-card bg-gray-50 rounded-lg overflow-hidden hover:shadow-2xl duration-300 h-full flex flex-col border border-gray-200">
-                            <div class="aspect-[4/3] bg-gray-200 overflow-hidden relative">
-                                <picture>
-                                    <source type="image/webp" srcset="Images/IP/IntorductorThumnail.webp">
-                                    <img src="Images/IP/IntorductorThumnail.jpg" alt="Estate agent referral portal dashboard on desktop and mobile" width="800" height="600" loading="lazy" decoding="async" class="object-cover w-full h-full group-hover:scale-105 portfolio-motion-target duration-500">
-                                </picture>
-                                <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300 portfolio-motion-target" aria-hidden="true"></div>
-                            </div>
-                            <div class="p-6 flex-1 flex flex-col">
-                                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-orange-600 transition-colors">Estate agent referral portal</h3>
-                                <p class="text-xs text-gray-500 mb-3">Implementation notes · responsive breakpoints · shared tokens.</p>
-                                <div class="flex flex-wrap gap-2 mb-4">
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">B2B SaaS</span>
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">PropTech</span>
-                                    <span class="text-xs bg-gray-200 text-gray-700 px-3 py-1 rounded-full">Automation</span>
-                                </div>
-                                <div class="mt-auto pt-4 border-t border-gray-100">
-                                    <p class="text-sm font-semibold text-gray-500">Impact</p>
-                                    <p class="text-lg text-orange-600 font-bold">Lead conversion increased by 45%</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-
-                 
-
-                 
-                </div>
-            </div>
-        </section>
-
-        <section class="px-6 py-20 bg-gray-50" aria-labelledby="about-me-heading">
-            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                <div class="flex justify-center">
-                    <div class="relative w-80 h-96 rounded-lg overflow-hidden shadow-xl">
-                        <picture>
-                            <source type="image/webp" srcset="Images/Professional Photo.webp">
-                            <img src="Images/Professional Photo.jpg" alt="Portrait of Mark Chamberlain" width="320" height="384" loading="lazy" decoding="async" class="w-full h-full object-cover grayscale hover:grayscale-0 portfolio-motion-target duration-500">
-                        </picture>
-                    </div>
-                </div>
-
-                <div>
-                    <h2 id="about-me-heading" class="text-4xl font-bold mb-8 text-gray-900">About me</h2>
-                    <div class="space-y-6 mb-8 text-gray-700">
-                        <p>I grew up in a small village and got into art early, the way a lot of people do.
-What shifted things was foundation year, when I found David Carson's work and
-realised design was about thinking, not decorating. I went to De Montfort University,
-came out into agencies, and spent years working across very different problems:
-charity campaigns, NHS communications, automotive advertising. I learned the craft
-and I learned how to think about things I hadn't encountered before.</p>
-
-                        <p>The move into product was gradual. As the web evolved I taught myself to build for it,
-which meant I could see the gap between what designers hand over and what developers
-actually need. That ended up being useful. I moved into product design for regulated
-financial services and have spent the last several years leading design across adviser
-workflows, compliance tooling, and management information reporting. When the work
-needed it I got into the codebase. I know enough VB.NET and C# to have a real
-conversation with engineers rather than guessing at constraints.</p>
-
-                        <p>Where I want to get to is lead or head of design, somewhere I can shape how a
-team approaches design problems rather than just solving them individually.</p>
-                    </div>
-
-                    <a href="mailto:markchamberlain5@gmail.com" class="portfolio-cta relative inline-block px-6 py-3 border-2 border-gray-900 text-gray-900 font-semibold overflow-hidden group transition-all duration-300 ease-out hover:scale-105 hover:text-white focus-visible:ring-2 focus-visible:ring-orange-600 focus-visible:ring-offset-2 rounded-sm">
-                        <span class="relative z-10">Get in touch</span>
-                        <span class="absolute inset-0 bg-orange-600 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300 ease-out portfolio-motion-target" aria-hidden="true"></span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <div id="footer-placeholder"></div>
-
-        </main>
-
-    </div>
-
-    <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
